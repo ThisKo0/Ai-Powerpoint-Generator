@@ -1,0 +1,4 @@
+PySide6
+PySide6-ds
+gradio_client
+pyinstaller
